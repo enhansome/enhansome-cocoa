@@ -209,7 +209,7 @@
             "open_issues": 2,
             "owner": "exyte",
             "repo": "PopupView",
-            "stars": 4064,
+            "stars": 4063,
             "topics": [
               "popup",
               "swiftui",
@@ -495,7 +495,7 @@
                 "open_issues": 42,
                 "owner": "HeroTransitions",
                 "repo": "Hero",
-                "stars": 22498,
+                "stars": 22499,
                 "topics": [
                   "animation",
                   "animations",
@@ -752,7 +752,7 @@
                 "open_issues": 3,
                 "owner": "andreamazz",
                 "repo": "BubbleTransition",
-                "stars": 3293,
+                "stars": 3292,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1321,7 +1321,7 @@
                 "open_issues": 12,
                 "owner": "Ramotion",
                 "repo": "folding-cell",
-                "stars": 10169,
+                "stars": 10170,
                 "topics": [
                   "animation",
                   "ios",
@@ -1440,7 +1440,7 @@
                 "open_issues": 26,
                 "owner": "Ramotion",
                 "repo": "fluid-slider",
-                "stars": 1985,
+                "stars": 1986,
                 "topics": [
                   "ios",
                   "library",
@@ -1854,7 +1854,7 @@
                 "open_issues": 2,
                 "owner": "exyte",
                 "repo": "PopupView",
-                "stars": 4064,
+                "stars": 4063,
                 "topics": [
                   "popup",
                   "swiftui",
@@ -2386,7 +2386,7 @@
                 "open_issues": 18,
                 "owner": "Ramotion",
                 "repo": "animated-tab-bar",
-                "stars": 11077,
+                "stars": 11076,
                 "topics": [
                   "animation",
                   "ios",
@@ -2946,7 +2946,7 @@
                 "open_issues": 1,
                 "owner": "ninjaprox",
                 "repo": "NVActivityIndicatorView",
-                "stars": 10713,
+                "stars": 10714,
                 "topics": [
                   "animation",
                   "carthage",
@@ -5184,7 +5184,7 @@
                 "open_issues": 82,
                 "owner": "Flipboard",
                 "repo": "FLAnimatedImage",
-                "stars": 7939,
+                "stars": 7940,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6207,7 +6207,7 @@
                 "open_issues": 5,
                 "owner": "Ramotion",
                 "repo": "reel-search",
-                "stars": 2504,
+                "stars": 2503,
                 "topics": [
                   "component",
                   "ios",
@@ -6261,7 +6261,7 @@
                 "open_issues": 19,
                 "owner": "skywinder",
                 "repo": "ActionSheetPicker-3.0",
-                "stars": 3371,
+                "stars": 3372,
                 "topics": [
                   "actionsheet",
                   "hacktoberfest",
@@ -6380,7 +6380,7 @@
                 "open_issues": 34,
                 "owner": "nghialv",
                 "repo": "MaterialKit",
-                "stars": 2484,
+                "stars": 2483,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6735,7 +6735,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:18:42.848Z",
+    "last_updated": "2026-12-02T22:39:39.897Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Cocoa controls for iOS, watchOS and macOS",
