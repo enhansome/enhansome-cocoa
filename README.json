@@ -102,7 +102,7 @@
             "open_issues": 3,
             "owner": "Cuberto",
             "repo": "rubber-range-picker",
-            "stars": 401,
+            "stars": 402,
             "topics": []
           },
           "first_seen": "2026-08-28T12:43:03.687Z"
@@ -151,7 +151,7 @@
             "open_issues": 48,
             "owner": "alexaubry",
             "repo": "BulletinBoard",
-            "stars": 5327,
+            "stars": 5321,
             "topics": [
               "card",
               "configuration",
@@ -178,7 +178,7 @@
             "open_issues": 12,
             "owner": "marcosgriselli",
             "repo": "ViewAnimator",
-            "stars": 7301,
+            "stars": 7300,
             "topics": [
               "animations",
               "ios",
@@ -205,11 +205,11 @@
             "id": 258158475,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-06T09:48:31Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-12T06:44:58Z",
+            "open_issues": 0,
             "owner": "exyte",
             "repo": "PopupView",
-            "stars": 4063,
+            "stars": 4064,
             "topics": [
               "popup",
               "swiftui",
@@ -312,7 +312,7 @@
                 "open_issues": 12,
                 "owner": "marcosgriselli",
                 "repo": "ViewAnimator",
-                "stars": 7301,
+                "stars": 7300,
                 "topics": [
                   "animations",
                   "ios",
@@ -343,7 +343,7 @@
                 "open_issues": 2,
                 "owner": "ivanvorobei",
                 "repo": "SPLarkController",
-                "stars": 981,
+                "stars": 977,
                 "topics": [
                   "animation",
                   "controller",
@@ -410,7 +410,7 @@
                 "open_issues": 3,
                 "owner": "WorldDownTown",
                 "repo": "ZoomTransitioning",
-                "stars": 671,
+                "stars": 670,
                 "topics": [
                   "animation",
                   "carthage",
@@ -438,7 +438,7 @@
                 "open_issues": 8,
                 "owner": "marty-suzuki",
                 "repo": "SABlurImageView",
-                "stars": 550,
+                "stars": 548,
                 "topics": [
                   "blur",
                   "carthage",
@@ -495,7 +495,7 @@
                 "open_issues": 42,
                 "owner": "HeroTransitions",
                 "repo": "Hero",
-                "stars": 22499,
+                "stars": 22502,
                 "topics": [
                   "animation",
                   "animations",
@@ -618,7 +618,7 @@
                 "open_issues": 2,
                 "owner": "Touchwonders",
                 "repo": "Transition",
-                "stars": 2622,
+                "stars": 2618,
                 "topics": [
                   "animation",
                   "controller",
@@ -717,7 +717,7 @@
                 "open_issues": 22,
                 "owner": "ChiliLabs",
                 "repo": "CHIPageControl",
-                "stars": 3468,
+                "stars": 3467,
                 "topics": [
                   "cocoapods",
                   "ibdesignable",
@@ -752,7 +752,7 @@
                 "open_issues": 3,
                 "owner": "andreamazz",
                 "repo": "BubbleTransition",
-                "stars": 3292,
+                "stars": 3289,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -794,7 +794,7 @@
                 "open_issues": 13,
                 "owner": "callumboddy",
                 "repo": "CBZSplashView",
-                "stars": 1474,
+                "stars": 1472,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -815,7 +815,7 @@
                 "open_issues": 14,
                 "owner": "IFTTT",
                 "repo": "JazzHands",
-                "stars": 6349,
+                "stars": 6348,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -836,7 +836,7 @@
                 "open_issues": 13,
                 "owner": "shu223",
                 "repo": "PulsingHalo",
-                "stars": 1778,
+                "stars": 1776,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -857,7 +857,7 @@
                 "open_issues": 1,
                 "owner": "daltoniam",
                 "repo": "DCAnimationKit",
-                "stars": 803,
+                "stars": 801,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -899,7 +899,7 @@
                 "open_issues": 11,
                 "owner": "Rightpoint",
                 "repo": "RZTransitions",
-                "stars": 1853,
+                "stars": 1850,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -920,7 +920,7 @@
                 "open_issues": 0,
                 "owner": "andreamazz",
                 "repo": "UITextField-Shake",
-                "stars": 720,
+                "stars": 719,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1102,7 +1102,7 @@
                 "open_issues": 0,
                 "owner": "mergesort",
                 "repo": "TableFlip",
-                "stars": 556,
+                "stars": 555,
                 "topics": [
                   "animation",
                   "ios",
@@ -1127,7 +1127,7 @@
                 "open_issues": 9,
                 "owner": "instant-solutions",
                 "repo": "ISTimeline",
-                "stars": 996,
+                "stars": 995,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -1152,7 +1152,7 @@
                 "open_issues": 77,
                 "owner": "SwipeCellKit",
                 "repo": "SwipeCellKit",
-                "stars": 6269,
+                "stars": 6266,
                 "topics": [
                   "drag",
                   "ios",
@@ -1205,8 +1205,8 @@
                 "id": 84613303,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-10-24T12:59:03Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-29T03:37:04Z",
+                "open_issues": 0,
                 "owner": "younatics",
                 "repo": "YNExpandableCell",
                 "stars": 451,
@@ -1238,7 +1238,7 @@
                 "open_issues": 4,
                 "owner": "bitwit",
                 "repo": "BWSwipeRevealCell",
-                "stars": 68,
+                "stars": 67,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1290,7 +1290,7 @@
                 "open_issues": 20,
                 "owner": "ApplikeySolutions",
                 "repo": "VegaScroll",
-                "stars": 2898,
+                "stars": 2897,
                 "topics": [
                   "animation",
                   "flowlayout",
@@ -1321,7 +1321,7 @@
                 "open_issues": 12,
                 "owner": "Ramotion",
                 "repo": "folding-cell",
-                "stars": 10170,
+                "stars": 10174,
                 "topics": [
                   "animation",
                   "ios",
@@ -1370,7 +1370,7 @@
                 "open_issues": 79,
                 "owner": "slackhq",
                 "repo": "SlackTextViewController",
-                "stars": 8240,
+                "stars": 8233,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1419,7 +1419,7 @@
                 "open_issues": 3,
                 "owner": "Cuberto",
                 "repo": "rubber-range-picker",
-                "stars": 401,
+                "stars": 402,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1440,7 +1440,7 @@
                 "open_issues": 26,
                 "owner": "Ramotion",
                 "repo": "fluid-slider",
-                "stars": 1986,
+                "stars": 1983,
                 "topics": [
                   "ios",
                   "library",
@@ -1526,7 +1526,7 @@
                 "open_issues": 85,
                 "owner": "Skyscanner",
                 "repo": "SkyFloatingLabelTextField",
-                "stars": 4117,
+                "stars": 4114,
                 "topics": [
                   "cocoapods",
                   "interface-builder",
@@ -1552,7 +1552,7 @@
                 "open_issues": 3,
                 "owner": "Ekhoo",
                 "repo": "Translucid",
-                "stars": 545,
+                "stars": 544,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1573,7 +1573,7 @@
                 "open_issues": 4,
                 "owner": "me-abhinav",
                 "repo": "NumberMorphView",
-                "stars": 1581,
+                "stars": 1577,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1664,15 +1664,12 @@
                 "id": 62551802,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2022-10-20T06:32:55Z",
+                "last_commit": "2026-12-18T12:12:36Z",
                 "open_issues": 30,
                 "owner": "whitesmith",
                 "repo": "WSTagsField",
-                "stars": 1279,
+                "stars": 1276,
                 "topics": [
-                  "carthage",
-                  "carthage-installation",
-                  "cocoapods",
                   "hashtag",
                   "hashtags",
                   "ios",
@@ -1792,7 +1789,7 @@
                 "open_issues": 112,
                 "owner": "cjwirth",
                 "repo": "RichEditorView",
-                "stars": 1889,
+                "stars": 1887,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1820,7 +1817,7 @@
                 "open_issues": 48,
                 "owner": "alexaubry",
                 "repo": "BulletinBoard",
-                "stars": 5327,
+                "stars": 5321,
                 "topics": [
                   "card",
                   "configuration",
@@ -1850,11 +1847,11 @@
                 "id": 258158475,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-06T09:48:31Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-12T06:44:58Z",
+                "open_issues": 0,
                 "owner": "exyte",
                 "repo": "PopupView",
-                "stars": 4063,
+                "stars": 4064,
                 "topics": [
                   "popup",
                   "swiftui",
@@ -1944,7 +1941,7 @@
                 "open_issues": 1,
                 "owner": "atrinh0",
                 "repo": "buttoncraft",
-                "stars": 447,
+                "stars": 448,
                 "topics": [
                   "button-animation",
                   "buttons",
@@ -1971,7 +1968,7 @@
                 "open_issues": 6,
                 "owner": "yannickl",
                 "repo": "DynamicButton",
-                "stars": 1149,
+                "stars": 1147,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -1992,7 +1989,7 @@
                 "open_issues": 0,
                 "owner": "exyte",
                 "repo": "FloatingButton",
-                "stars": 1272,
+                "stars": 1274,
                 "topics": [
                   "swiftui",
                   "swiftui-animations",
@@ -2130,7 +2127,7 @@
                 "open_issues": 3,
                 "owner": "leonardocardoso",
                 "repo": "NFDownloadButton",
-                "stars": 436,
+                "stars": 435,
                 "topics": [
                   "animation",
                   "button",
@@ -2221,7 +2218,7 @@
                 "open_issues": 32,
                 "owner": "okmr-d",
                 "repo": "DOFavoriteButton",
-                "stars": 3571,
+                "stars": 3570,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -2249,7 +2246,7 @@
                 "open_issues": 17,
                 "owner": "Ahmadalsofi",
                 "repo": "SOTabBar",
-                "stars": 676,
+                "stars": 674,
                 "topics": [
                   "animation",
                   "bottombar",
@@ -2280,7 +2277,7 @@
                 "open_issues": 19,
                 "owner": "marcosgriselli",
                 "repo": "SwipeableTabBarController",
-                "stars": 1531,
+                "stars": 1530,
                 "topics": [
                   "animation",
                   "cocoapods",
@@ -2312,7 +2309,7 @@
                 "open_issues": 6,
                 "owner": "Cuberto",
                 "repo": "flashy-tabbar",
-                "stars": 728,
+                "stars": 729,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -2354,7 +2351,7 @@
                 "open_issues": 73,
                 "owner": "telly",
                 "repo": "TLYShyNavBar",
-                "stars": 3685,
+                "stars": 3680,
                 "topics": [
                   "cocoapods",
                   "ios",
@@ -2386,7 +2383,7 @@
                 "open_issues": 18,
                 "owner": "Ramotion",
                 "repo": "animated-tab-bar",
-                "stars": 11076,
+                "stars": 11077,
                 "topics": [
                   "animation",
                   "ios",
@@ -2414,7 +2411,7 @@
                 "open_issues": 87,
                 "owner": "uias",
                 "repo": "Tabman",
-                "stars": 2920,
+                "stars": 2918,
                 "topics": [
                   "ios",
                   "swift",
@@ -2471,7 +2468,7 @@
                 "open_issues": 14,
                 "owner": "Yalantis",
                 "repo": "FoldingTabBar.iOS",
-                "stars": 3652,
+                "stars": 3650,
                 "topics": [
                   "animation",
                   "carthage",
@@ -2663,7 +2660,7 @@
                 "open_issues": 0,
                 "owner": "yonat",
                 "repo": "StepProgressView",
-                "stars": 381,
+                "stars": 380,
                 "topics": [
                   "progress",
                   "swift",
@@ -2754,7 +2751,7 @@
                 "open_issues": 9,
                 "owner": "keygx",
                 "repo": "GradientCircularProgress",
-                "stars": 543,
+                "stars": 542,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -2784,7 +2781,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "DockProgress",
-                "stars": 1360,
+                "stars": 1361,
                 "topics": [
                   "dock",
                   "icon",
@@ -2813,7 +2810,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "CircularProgress",
-                "stars": 579,
+                "stars": 578,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -2946,7 +2943,7 @@
                 "open_issues": 1,
                 "owner": "ninjaprox",
                 "repo": "NVActivityIndicatorView",
-                "stars": 10714,
+                "stars": 10706,
                 "topics": [
                   "animation",
                   "carthage",
@@ -3003,7 +3000,7 @@
                 "open_issues": 7,
                 "owner": "fabianofrancesconi",
                 "repo": "FFCircularProgressView",
-                "stars": 985,
+                "stars": 984,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3024,7 +3021,7 @@
                 "open_issues": 48,
                 "owner": "Marxon13",
                 "repo": "M13ProgressSuite",
-                "stars": 3887,
+                "stars": 3883,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3135,7 +3132,7 @@
                 "open_issues": 14,
                 "owner": "tbxark",
                 "repo": "PinterestSegment",
-                "stars": 690,
+                "stars": 691,
                 "topics": [
                   "cocoapods",
                   "coreanimation",
@@ -3187,10 +3184,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2024-03-12T06:52:56Z",
-                "open_issues": 41,
+                "open_issues": 40,
                 "owner": "CaliCastle",
                 "repo": "PopMenu",
-                "stars": 1690,
+                "stars": 1689,
                 "topics": [
                   "actionsheet",
                   "carthage",
@@ -3252,7 +3249,7 @@
                 "open_issues": 12,
                 "owner": "yysskk",
                 "repo": "SwipeMenuViewController",
-                "stars": 1275,
+                "stars": 1276,
                 "topics": [
                   "animation-library",
                   "ios",
@@ -3279,7 +3276,7 @@
                 "open_issues": 27,
                 "owner": "xmartlabs",
                 "repo": "XLActionController",
-                "stars": 3293,
+                "stars": 3290,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -3304,11 +3301,11 @@
                 "id": 82458708,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-10-24T13:58:03Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-29T03:39:28Z",
+                "open_issues": 0,
                 "owner": "younatics",
                 "repo": "YNDropDownMenu",
-                "stars": 1325,
+                "stars": 1323,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -3340,7 +3337,7 @@
                 "open_issues": 6,
                 "owner": "antoniocasero",
                 "repo": "Panels",
-                "stars": 1485,
+                "stars": 1484,
                 "topics": [
                   "bottom",
                   "containerviewcontroller",
@@ -3375,7 +3372,7 @@
                 "open_issues": 46,
                 "owner": "jonkykong",
                 "repo": "SideMenu",
-                "stars": 5817,
+                "stars": 5814,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -3469,7 +3466,7 @@
                 "open_issues": 314,
                 "owner": "xmartlabs",
                 "repo": "XLPagerTabStrip",
-                "stars": 6989,
+                "stars": 6985,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -3552,7 +3549,7 @@
                 "open_issues": 131,
                 "owner": "romaonthego",
                 "repo": "RESideMenu",
-                "stars": 7029,
+                "stars": 7024,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3604,7 +3601,7 @@
                 "open_issues": 91,
                 "owner": "romaonthego",
                 "repo": "REFrostedViewController",
-                "stars": 2925,
+                "stars": 2924,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3622,10 +3619,10 @@
                 "language": "Objective-C",
                 "license": "MIT",
                 "last_commit": "2014-09-26T17:00:18Z",
-                "open_issues": 18,
+                "open_issues": 17,
                 "owner": "twotoasters",
                 "repo": "TWTSideMenuViewController",
-                "stars": 840,
+                "stars": 839,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3702,7 +3699,7 @@
                 "open_issues": 3,
                 "owner": "DroidsOnRoids",
                 "repo": "MPParallaxView",
-                "stars": 1732,
+                "stars": 1731,
                 "topics": [
                   "ios",
                   "parallax",
@@ -3727,7 +3724,7 @@
                 "open_issues": 2,
                 "owner": "maxep",
                 "repo": "MXParallaxHeader",
-                "stars": 1731,
+                "stars": 1736,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3889,7 +3886,7 @@
                 "open_issues": 63,
                 "owner": "pkluz",
                 "repo": "PKHUD",
-                "stars": 3766,
+                "stars": 3765,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3945,7 +3942,7 @@
                 "open_issues": 3,
                 "owner": "candostdagdeviren",
                 "repo": "CDAlertView",
-                "stars": 1133,
+                "stars": 1132,
                 "topics": [
                   "alert",
                   "alert-messages",
@@ -3977,7 +3974,7 @@
                 "open_issues": 68,
                 "owner": "cruffenach",
                 "repo": "CRToast",
-                "stars": 4110,
+                "stars": 4108,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -3998,7 +3995,7 @@
                 "open_issues": 3,
                 "owner": "atljeremy",
                 "repo": "JFMinimalNotifications",
-                "stars": 927,
+                "stars": 926,
                 "topics": [
                   "customizable",
                   "ios",
@@ -4026,7 +4023,7 @@
                 "open_issues": 93,
                 "owner": "KrauseFx",
                 "repo": "TSMessages",
-                "stars": 4829,
+                "stars": 4824,
                 "topics": [
                   "cocoapods",
                   "ios",
@@ -4054,7 +4051,7 @@
                 "open_issues": 0,
                 "owner": "LeoNatan",
                 "repo": "LNNotificationsUI",
-                "stars": 782,
+                "stars": 781,
                 "topics": [
                   "cocoa-touch",
                   "ios",
@@ -4079,10 +4076,10 @@
                 "language": "Objective-C",
                 "license": "MIT",
                 "last_commit": "2018-09-17T01:38:44Z",
-                "open_issues": 16,
+                "open_issues": 15,
                 "owner": "terryworona",
                 "repo": "TWMessageBarManager",
-                "stars": 1747,
+                "stars": 1746,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -4124,7 +4121,7 @@
                 "open_issues": 3,
                 "owner": "cwRichardKim",
                 "repo": "RKNotificationHub",
-                "stars": 3020,
+                "stars": 3019,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -4354,7 +4351,7 @@
                 "open_issues": 4,
                 "owner": "stuffrabbit",
                 "repo": "SwiftSpreadsheet",
-                "stars": 637,
+                "stars": 636,
                 "topics": [
                   "custom",
                   "spreadsheet",
@@ -4406,7 +4403,7 @@
                 "open_issues": 3,
                 "owner": "yacir",
                 "repo": "CollectionViewSlantedLayout",
-                "stars": 2339,
+                "stars": 2336,
                 "topics": [
                   "collection-view",
                   "collectionview",
@@ -4563,7 +4560,7 @@
                 "open_issues": 2,
                 "owner": "marty-suzuki",
                 "repo": "SAHistoryNavigationViewController",
-                "stars": 1549,
+                "stars": 1548,
                 "topics": [
                   "animation",
                   "support-3d-touch",
@@ -4650,7 +4647,7 @@
                 "open_issues": 8,
                 "owner": "tispr",
                 "repo": "tispr-card-stack",
-                "stars": 845,
+                "stars": 844,
                 "topics": [
                   "indy"
                 ]
@@ -4748,7 +4745,7 @@
                 "open_issues": 50,
                 "owner": "Yalantis",
                 "repo": "Koloda",
-                "stars": 5384,
+                "stars": 5379,
                 "topics": [
                   "animation",
                   "cards",
@@ -4780,7 +4777,7 @@
                 "open_issues": 25,
                 "owner": "PaoloCuscela",
                 "repo": "Cards",
-                "stars": 4192,
+                "stars": 4191,
                 "topics": [
                   "cards",
                   "ibdesignable",
@@ -4812,7 +4809,7 @@
                 "open_issues": 15,
                 "owner": "JoniVR",
                 "repo": "VerticalCardSwiper",
-                "stars": 1538,
+                "stars": 1539,
                 "topics": [
                   "animation",
                   "cards",
@@ -4853,10 +4850,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2025-11-03T13:07:25Z",
-                "open_issues": 96,
+                "open_issues": 95,
                 "owner": "slackhq",
                 "repo": "PanModal",
-                "stars": 3763,
+                "stars": 3761,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -4926,7 +4923,7 @@
                 "open_issues": 117,
                 "owner": "ElaWorkshop",
                 "repo": "TagListView",
-                "stars": 2661,
+                "stars": 2660,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -4947,7 +4944,7 @@
                 "open_issues": 29,
                 "owner": "optonaut",
                 "repo": "ActiveLabel.swift",
-                "stars": 4593,
+                "stars": 4591,
                 "topics": [
                   "activelabel",
                   "swift",
@@ -4980,7 +4977,7 @@
                 "open_issues": 0,
                 "owner": "Yalantis",
                 "repo": "Preloader.Ophiuchus",
-                "stars": 873,
+                "stars": 871,
                 "topics": [
                   "animation",
                   "cocoapods",
@@ -5019,7 +5016,7 @@
                 "open_issues": 2,
                 "owner": "suzuki-0000",
                 "repo": "HoneycombView",
-                "stars": 202,
+                "stars": 201,
                 "topics": [
                   "honeycomb",
                   "swift",
@@ -5044,7 +5041,7 @@
                 "open_issues": 15,
                 "owner": "scihant",
                 "repo": "CTPanoramaView",
-                "stars": 1044,
+                "stars": 1042,
                 "topics": [
                   "360-photo",
                   "carthage",
@@ -5073,7 +5070,7 @@
                 "open_issues": 0,
                 "owner": "gkye",
                 "repo": "ComplimentaryGradientView",
-                "stars": 733,
+                "stars": 732,
                 "topics": [
                   "cocoapods",
                   "color",
@@ -5136,7 +5133,7 @@
                 "open_issues": 5,
                 "owner": "bachonk",
                 "repo": "InitialsImageView",
-                "stars": 216,
+                "stars": 215,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -5157,7 +5154,7 @@
                 "open_issues": 24,
                 "owner": "hyperoslo",
                 "repo": "Lightbox",
-                "stars": 1742,
+                "stars": 1743,
                 "topics": [
                   "image",
                   "ios",
@@ -5184,7 +5181,7 @@
                 "open_issues": 82,
                 "owner": "Flipboard",
                 "repo": "FLAnimatedImage",
-                "stars": 7940,
+                "stars": 7939,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -5359,7 +5356,7 @@
                 "open_issues": 10,
                 "owner": "louisdh",
                 "repo": "panelkit",
-                "stars": 3735,
+                "stars": 3730,
                 "topics": [
                   "ios",
                   "ipad",
@@ -5431,7 +5428,7 @@
                 "open_issues": 20,
                 "owner": "ApplikeySolutions",
                 "repo": "PandoraPlayer",
-                "stars": 1202,
+                "stars": 1205,
                 "topics": [
                   "animation",
                   "artist",
@@ -5541,7 +5538,7 @@
                 "open_issues": 11,
                 "owner": "efremidze",
                 "repo": "VisualEffectView",
-                "stars": 1434,
+                "stars": 1436,
                 "topics": [
                   "apple",
                   "blur",
@@ -5579,7 +5576,7 @@
                 "open_issues": 5,
                 "owner": "kf99916",
                 "repo": "TimelineTableViewCell",
-                "stars": 1321,
+                "stars": 1320,
                 "topics": [
                   "cocoapods",
                   "swift",
@@ -5605,7 +5602,7 @@
                 "open_issues": 10,
                 "owner": "itsmeichigo",
                 "repo": "DateTimePicker",
-                "stars": 1851,
+                "stars": 1850,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -5648,11 +5645,11 @@
                 "id": 44537782,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-09-12T19:00:47Z",
-                "open_issues": 35,
+                "last_commit": "2026-12-27T15:36:36Z",
+                "open_issues": 33,
                 "owner": "richardtop",
                 "repo": "CalendarKit",
-                "stars": 2704,
+                "stars": 2705,
                 "topics": [
                   "calendar",
                   "calendarkit",
@@ -5686,7 +5683,7 @@
                 "open_issues": 117,
                 "owner": "johnvuko",
                 "repo": "JTCalendar",
-                "stars": 2736,
+                "stars": 2737,
                 "topics": [
                   "calendar",
                   "ios"
@@ -5710,7 +5707,7 @@
                 "open_issues": 503,
                 "owner": "WenchaoD",
                 "repo": "FSCalendar",
-                "stars": 10625,
+                "stars": 10621,
                 "topics": [
                   "calendar",
                   "carthage",
@@ -5849,7 +5846,7 @@
                 "open_issues": 18,
                 "owner": "MatthewYork",
                 "repo": "MYBlurIntroductionView",
-                "stars": 1509,
+                "stars": 1508,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -5870,7 +5867,7 @@
                 "open_issues": 45,
                 "owner": "mamaral",
                 "repo": "Onboard",
-                "stars": 6544,
+                "stars": 6541,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -5927,7 +5924,7 @@
                 "open_issues": 1,
                 "owner": "SvenTiigi",
                 "repo": "FlyoverKit",
-                "stars": 713,
+                "stars": 712,
                 "topics": [
                   "360degree",
                   "mapview",
@@ -5995,7 +5992,7 @@
                 "open_issues": 4,
                 "owner": "Yalantis",
                 "repo": "PullToMakeSoup",
-                "stars": 1907,
+                "stars": 1906,
                 "topics": [
                   "animation",
                   "carthage",
@@ -6093,7 +6090,7 @@
                 "open_issues": 5,
                 "owner": "cemolcay",
                 "repo": "PullToRefreshCoreText",
-                "stars": 309,
+                "stars": 308,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6121,7 +6118,7 @@
                 "open_issues": 8,
                 "owner": "yoavlt",
                 "repo": "LiquidLoader",
-                "stars": 1324,
+                "stars": 1323,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6207,7 +6204,7 @@
                 "open_issues": 5,
                 "owner": "Ramotion",
                 "repo": "reel-search",
-                "stars": 2503,
+                "stars": 2502,
                 "topics": [
                   "component",
                   "ios",
@@ -6261,7 +6258,7 @@
                 "open_issues": 19,
                 "owner": "skywinder",
                 "repo": "ActionSheetPicker-3.0",
-                "stars": 3372,
+                "stars": 3373,
                 "topics": [
                   "actionsheet",
                   "hacktoberfest",
@@ -6297,7 +6294,7 @@
                 "open_issues": 28,
                 "owner": "intuit",
                 "repo": "CardParts",
-                "stars": 2512,
+                "stars": 2511,
                 "topics": [
                   "cardparts",
                   "cards",
@@ -6325,7 +6322,7 @@
                 "open_issues": 7,
                 "owner": "raulriera",
                 "repo": "TextFieldEffects",
-                "stars": 6010,
+                "stars": 6007,
                 "topics": [
                   "animation",
                   "effects",
@@ -6380,7 +6377,7 @@
                 "open_issues": 34,
                 "owner": "nghialv",
                 "repo": "MaterialKit",
-                "stars": 2483,
+                "stars": 2481,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6408,7 +6405,7 @@
                 "open_issues": 39,
                 "owner": "andreamazz",
                 "repo": "AMScrollingNavbar",
-                "stars": 5978,
+                "stars": 5973,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6429,7 +6426,7 @@
                 "open_issues": 40,
                 "owner": "bryankeller",
                 "repo": "BLKFlexibleHeightBar",
-                "stars": 3052,
+                "stars": 3049,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6485,7 +6482,7 @@
                 "open_issues": 105,
                 "owner": "Augustyniak",
                 "repo": "RATreeView",
-                "stars": 2476,
+                "stars": 2475,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6562,7 +6559,7 @@
                 "open_issues": 62,
                 "owner": "mariohahn",
                 "repo": "MHVideoPhotoGallery",
-                "stars": 1939,
+                "stars": 1940,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6590,7 +6587,7 @@
                 "open_issues": 17,
                 "owner": "sahin",
                 "repo": "VideoSplashKit",
-                "stars": 1212,
+                "stars": 1211,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6611,7 +6608,7 @@
                 "open_issues": 50,
                 "owner": "0xced",
                 "repo": "XCDYouTubeKit",
-                "stars": 2922,
+                "stars": 2920,
                 "topics": [
                   "player",
                   "video",
@@ -6654,17 +6651,17 @@
               "description": "from JaviSoto:",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Customizable UIKit badge view like the one on applications in the iOS springboard.",
                 "homepage": null,
                 "id": 5174929,
                 "language": "Objective-C",
                 "license": "MIT",
-                "last_commit": "2020-09-12T12:27:10Z",
+                "last_commit": "2026-12-30T20:52:42Z",
                 "open_issues": 8,
                 "owner": "JaviSoto",
                 "repo": "JSBadgeView",
-                "stars": 1277,
+                "stars": 1276,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6689,10 +6686,10 @@
                 "language": "Objective-C",
                 "license": "MIT",
                 "last_commit": "2021-07-17T09:11:42Z",
-                "open_issues": 24,
+                "open_issues": 23,
                 "owner": "CSStickyHeaderFlowLayout",
                 "repo": "CSStickyHeaderFlowLayout",
-                "stars": 5017,
+                "stars": 5014,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6714,13 +6711,13 @@
                 "description": "A beautiful rich text WYSIWYG editor for iOS with a syntax highlighted source view",
                 "homepage": null,
                 "id": 16393248,
-                "language": "Objective-C",
+                "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2021-09-07T17:08:31Z",
+                "last_commit": "2026-12-29T23:40:00Z",
                 "open_issues": 131,
                 "owner": "nnhubbard",
                 "repo": "ZSSRichTextEditor",
-                "stars": 3775,
+                "stars": 3771,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:43:03.687Z"
@@ -6735,7 +6732,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:39:39.897Z",
+    "last_updated": "2027-01-02T07:41:02.201Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Cocoa controls for iOS, watchOS and macOS",
@@ -6744,7 +6741,7 @@
       "language": "JavaScript",
       "license": null,
       "last_commit": "2022-05-21T09:55:05Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "v-braun",
       "repo": "awesome-cocoa",
       "stars": 98,
